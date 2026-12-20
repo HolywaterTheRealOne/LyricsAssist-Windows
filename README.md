@@ -2,9 +2,28 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.0/LyricsAssist-1.3.0-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.0/LyricsAssist-1.3.0.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.3.0
+## Windows 1.3.1
+
+**LyricsAssist 1.3.1 für Windows** erleichtert die Kopplung mit Android und das Anhören eigener Aufnahmen.
+
+- **Kopplung** – Klicke den QR-Code an, um ihn zu vergrößern. Auf Android 1.19 hilft ein Scanrahmen beim Ausrichten.
+- **Firewall-Hilfe** – Wenn die Bestätigung ausbleibt, öffne die Hilfe im Kopplungsfenster. Sie zeigt die Verbindung an und kann nach deiner Zustimmung und Windows-Administratorbestätigung eine eingehende TCP-Regel für den Programmpfad, die gewählte IP-Adresse und den aktuellen Port anlegen. Im privaten Heimnetz gilt sie für das lokale Subnetz. Bei Tailscale ist sie auf die gewählte Tailscale-Adresse und den Tailscale-IPv4-Bereich beschränkt. Es gibt keine allgemeine Freigabe für öffentliche WLANs. Vorhandene Sperren bleiben wirksam. Die Regel bleibt für den Abgleich gespeichert und kann in der Windows-Firewall entfernt werden.
+- **Wortnotizen** – Das rote × löscht nach Bestätigung nur die Notiz. Klicke daneben, um die Sprechblase zu schließen.
+- **Aufnahmen** – Der Kopfhörer öffnet den neuesten Take des Songs in einem eigenen Player. Der Beat pausiert. Das Mikrofon bleibt für weitere Aufnahmen erreichbar. In den Einstellungen siehst du die Windows-Standardgeräte für Ein- und Ausgabe.
+- **Songstatus** – Klicke in der Albumleiste, der Songliste oder auf dem Titelbild auf das Symbol. Wähle den neuen Status direkt im Menü.
+- **Updates** – Der Installationsdialog wird erst nach Abschluss der Versionsprüfung geöffnet.
+
+Die MSI installiert die App. Die EXE läuft ohne Installation. Das Update-Manifest ist signiert. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Funktionstests stehen aus.
+
+### English
+
+Click to enlarge the QR code. Android 1.19 adds a centered scan guide. Firewall help offers a scoped TCP rule for the current executable, local address and pairing port. It requires your consent and Windows administrator approval. Private LAN rules cover the local subnet. Tailscale rules target the chosen Tailscale address and Tailscale IPv4 range. Rules persist for sync and can be removed in Windows Firewall. Existing blocks still apply.
+
+The red × confirms note deletion. Click outside to dismiss. Open the latest voice take with the headphones button. Playback pauses the beat. Settings show Windows default input and output devices. Use status symbols to select a new status. The updater completes its check before showing installation options. Device testing is pending.
+
+## Schreiben und üben
 
 LyricsAssist ist ein lokales Songbuch für Windows mit Beatplayer, Textversionen und optionalem Abgleich mit Android.
 
@@ -56,7 +75,7 @@ Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformati
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.0/LyricsAssist-1.3.0-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.0/LyricsAssist-1.3.0.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
