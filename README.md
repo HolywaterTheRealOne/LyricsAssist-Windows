@@ -2,26 +2,28 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.2/LyricsAssist-1.3.2-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.2/LyricsAssist-1.3.2.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.3.1
+## Windows 1.3.2
 
-**LyricsAssist 1.3.1 für Windows** erleichtert die Kopplung mit Android und das Anhören eigener Aufnahmen.
+**LyricsAssist 1.3.2 für Windows** hält den Abgleich im Hintergrund aktiv. Du kannst direkt von der Wellenform in die passende Textstelle springen und die Startbibliothek beim Koppeln festlegen.
 
-- **Kopplung** – Klicke den QR-Code an, um ihn zu vergrößern. Auf Android 1.19 hilft ein Scanrahmen beim Ausrichten.
-- **Firewall-Hilfe** – Wenn die Bestätigung ausbleibt, öffne die Hilfe im Kopplungsfenster. Sie zeigt die Verbindung an und kann nach deiner Zustimmung und Windows-Administratorbestätigung eine eingehende TCP-Regel für den Programmpfad, die gewählte IP-Adresse und den aktuellen Port anlegen. Im privaten Heimnetz gilt sie für das lokale Subnetz. Bei Tailscale ist sie auf die gewählte Tailscale-Adresse und den Tailscale-IPv4-Bereich beschränkt. Es gibt keine allgemeine Freigabe für öffentliche WLANs. Vorhandene Sperren bleiben wirksam. Die Regel bleibt für den Abgleich gespeichert und kann in der Windows-Firewall entfernt werden.
-- **Wortnotizen** – Das rote × löscht nach Bestätigung nur die Notiz. Klicke daneben, um die Sprechblase zu schließen.
-- **Aufnahmen** – Der Kopfhörer öffnet den neuesten Take des Songs in einem eigenen Player. Der Beat pausiert. Das Mikrofon bleibt für weitere Aufnahmen erreichbar. In den Einstellungen siehst du die Windows-Standardgeräte für Ein- und Ausgabe.
-- **Songstatus** – Klicke in der Albumleiste, der Songliste oder auf dem Titelbild auf das Symbol. Wähle den neuen Status direkt im Menü.
-- **Updates** – Der Installationsdialog wird erst nach Abschluss der Versionsprüfung geöffnet.
+- **Infobereich** – Das X blendet das Hauptfenster aus. LyricsAssist speichert den Text, beendet eine laufende Mikrofonaufnahme und pausiert Beat und Autoscroll. Der Abgleich bleibt aktiv. Linksklick auf das Symbol öffnet das Fenster, Rechtsklick → **Vollständig beenden** schließt die App.
+- **Updates** – Installiere 1.3.2 einmal über das bisherige Verfahren. Ab dann sucht die App beim Start und alle vier Stunden nach neuen Versionen. Sie lädt Updates herunter, prüft die signierte Versionsdatei und die Prüfsumme, wartet auf eine Pause, speichert und startet nach der Aktualisierung neu. Laufende Aufnahmen, Wiedergabe und offene Dialoge haben Vorrang. Die MSI-Installation nutzt Windows Installer, die einzelne EXE wird am bisherigen Ort ersetzt. Der Ordner muss beschreibbar sein. Unter **Einstellungen → Updates** kannst du die Automatik abschalten.
+- **Erster Abgleich** – Mit [Android ab 1.20](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) wählst du auf Android nach dem Scan oder der Codeeingabe beide Bibliotheken, nur PC oder nur Android. Standard ist das Zusammenführen. Bei einer einzelnen Quelle wird die andere Bibliothek nach Bestätigung gesichert und ersetzt. Die Sicherung enthält Alben, Songs, Versionen und Cover. Audio, Notizen und Einstellungen sind nicht enthalten. Danach synchronisieren die Geräte in beide Richtungen. Weitere gekoppelte Geräte können Songs wieder hinzufügen.
+- **Sicherung wiederfinden** – Am PC unter **Einstellungen → Vor dem Koppeln** oder in `%LOCALAPPDATA%\LyricsAssist\PairingBackups`, auf Android unter **Sicherungen → Vor dem Koppeln**. Sichere wichtige Dateien zusätzlich separat.
+- **Neu verbinden** – Die Kopplungseinstellungen zeigen den letzten Kontakt als Verbindungsstatus. Starte die gespeicherten Verbindungen neu, ohne erneut einen QR-Code zu scannen. Ein kurzer Netzausfall lässt die Kopplung bestehen. **Trennen** meldet das Gerät beim nächsten Kontakt auch auf der Gegenseite ab. Windows hält eine ausstehende Abmeldung bis zu 30 Tage bereit. Die Songs bleiben erhalten.
+- **Beat und Text** – Klicke auf Tag-Namen oder Striche in der Wellenform. Der Beat startet am Einsatz und der Text springt mit. Ausgeblendete Tags wie Hook lassen sich unter ihrem Namen wieder aktivieren, mit oder ohne Nummerierung. Eine Lyrics-Zeile zählt als geschätzter Bar. Mit `|` teilst du sie in mehrere Bars.
 
-Die MSI installiert die App. Die EXE läuft ohne Installation. Das Update-Manifest ist signiert. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Funktionstests stehen aus.
+Wähle die **MSI** für den Installationsassistenten oder die **EXE** für den direkten Start. Beide Varianten verwenden dieselbe lokale Bibliothek. Schließe eine laufende Version vor der manuellen Installation vollständig. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Die Funktionstests stehen noch aus.
 
 ### English
 
-Click to enlarge the QR code. Android 1.19 adds a centered scan guide. Firewall help offers a scoped TCP rule for the current executable, local address and pairing port. It requires your consent and Windows administrator approval. Private LAN rules cover the local subnet. Tailscale rules target the chosen Tailscale address and Tailscale IPv4 range. Rules persist for sync and can be removed in Windows Firewall. Existing blocks still apply.
+X now hides the window, stops recording and pauses playback while sync stays active. Click the tray icon to reopen or right-click to quit. Install 1.3.2 once using the previous method. Future updates are downloaded and verified automatically, then applied during a break. The app restarts after installation. Installed and portable copies keep their respective format. You can turn this off in Settings.
 
-The red × confirms note deletion. Click outside to dismiss. Open the latest voice take with the headphones button. Playback pauses the beat. Settings show Windows default input and output devices. Use status symbols to select a new status. The updater completes its check before showing installation options. Device testing is pending.
+Pair with Android 1.20 or newer to choose both libraries, PC only or Android only on Android. A single source replaces the destination after confirmation and a local JSON backup. Audio, notes and settings are excluded. Sync then runs both ways. Other devices can bring songs back. Reconnect retries saved links. Unpairing takes effect remotely on next contact. Windows keeps a pending notice for up to 30 days.
+
+Click a waveform label or mark to play and show that section. Restore hidden tags by name and choose numbering. A nonempty lyric line counts as one estimated bar. Use `|` to split it. Functional testing is pending.
 
 ## Schreiben und üben
 
@@ -58,16 +60,16 @@ Für Windows 11 mit .NET Framework 4.8. Schließe eine laufende Testversion. Öf
 
 Die App startet auf Englisch. Wähle **… → Deutsch**. **Mit Windows starten** ist optional und standardmäßig aus. Bei aktivierter Option öffnet sich die App bei der Anmeldung minimiert. Nach einem Wechsel von der Einzeldatei zur installierten App die Option ggf. einmal aus- und wieder einschalten.
 
-Die automatische Suche prüft beim Start und alle vier Stunden die Versionsdatei auf GitHub. Du kannst sie unter **… → Updates** deaktivieren und jederzeit manuell prüfen. GitHub erhält dabei deine IP-Adresse. Songdaten werden nicht hochgeladen. Die App prüft die Signatur der Versionsdatei und die SHA-256-Prüfsumme der MSI. Die Installation benötigt deine Bestätigung und verwendet auch bei der Einzeldatei den Installationsassistenten. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Windows kann beim Download oder Start eine Warnung anzeigen.
+Die automatische Suche prüft beim Start und alle vier Stunden die Versionsdatei auf GitHub. Du kannst sie unter **… → Updates** deaktivieren und jederzeit manuell prüfen. GitHub erhält dabei deine IP-Adresse. Songdaten werden nicht hochgeladen. Die App prüft die Signatur der Versionsdatei und die SHA-256-Prüfsumme der MSI. Die Einzeldatei erhält ihre eigene signierte Versionsdatei und wird direkt aktualisiert. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Windows kann beim Download oder Start eine Warnung anzeigen.
 
 ## Geräte verbinden
 
 1. Sichere die vorhandenen Bibliotheken. Öffne am PC **… → WLAN-Abgleich**. Wähle die Heimnetzadresse, falls mehrere angezeigt werden. Falls Windows nachfragt, erlaube den Netzwerkzugriff nur in privaten Netzwerken.
 2. Öffne auf Android **… → WLAN-Abgleich mit Windows → QR-Code scannen**. Vergleiche die sechs Zeichen und bestätige auf beiden Geräten. Verwende nur Geräte, denen du vertraust.
-3. Am PC kannst du unter **… → WLAN-Abgleich → Android-Gerät verbinden** weitere Geräte hinzufügen. Nutze für jedes Gerät einen neuen Code. Bereits bestehende Bibliotheken werden zusammengeführt. Gleiche Titel aus unabhängigen Bibliotheken können mehrfach vorkommen.
-4. Lass die Windows-App im selben privaten IPv4-Netz oder gemeinsamen Tailnet geöffnet. Sie darf minimiert sein. Öffne und entsperre LyricsAssist auf Android. Geräte tauschen Änderungen über den PC aus. Ein direkter Abgleich zweier Android-Geräte ohne PC ist nicht vorgesehen.
+3. Am PC kannst du unter **… → WLAN-Abgleich → Android-Gerät verbinden** weitere Geräte hinzufügen. Nutze für jedes Gerät einen neuen Code. Bei einer neuen Kopplung wählst du die Startbibliothek auf Android. Gleiche Titel aus unabhängigen Bibliotheken können mehrfach vorkommen.
+4. Lass die Windows-App im selben privaten IPv4-Netz oder gemeinsamen Tailnet geöffnet. Sie darf im Infobereich weiterlaufen. Öffne und entsperre LyricsAssist auf Android. Geräte tauschen Änderungen über den PC aus. Ein direkter Abgleich zweier Android-Geräte ohne PC ist nicht vorgesehen.
 5. Die Schutzpause beträgt acht Sekunden nach der letzten gespeicherten Texteingabe und 30 Sekunden bei größeren Löschungen. Aktiver Autoscroll oder offene Menüs können den Abgleich verzögern. Bei konkurrierenden Textänderungen prüfe die zusätzliche Fassung mit **(Android)**. Beats bleiben lokal.
-6. Trenne Geräte auf beiden Seiten, beispielsweise vor einem Gerätewechsel. Bereits übertragene Daten bleiben erhalten. Bei einer geänderten PC-Adresse neu koppeln.
+6. Trenne ein Gerät vor einem Wechsel und warte, bis die Gegenseite die Nachricht erhalten hat. Bereits übertragene Daten bleiben erhalten. Bei einer geänderten PC-Adresse neu koppeln.
 
 ## Daten und Sicherungen
 
@@ -75,7 +77,7 @@ Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformati
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.1/LyricsAssist-1.3.1.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.2/LyricsAssist-1.3.2-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.2/LyricsAssist-1.3.2.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
