@@ -2,34 +2,34 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.5/LyricsAssist-1.3.5-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.5/LyricsAssist-1.3.5.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.0/LyricsAssist-1.4.0-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.0/LyricsAssist-1.4.0.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.3.5
+## Windows 1.4.0
 
-**LyricsAssist 1.3.5 für Windows** nutzt Heimnetz und Tailscale mit derselben Kopplung.
+**LyricsAssist Windows 1.4.0** bringt ein erstes Mehrspurstudio direkt in den Editor.
 
-- **Einmal verbinden.** Aktualisiere beide Apps auf mindestens Android 1.23 und Windows 1.3.5. Lass sie einmal über die bisherige Verbindung synchronisieren, während Tailscale und das private Heimnetz am PC aktiv sind. Android merkt sich weitere erreichbare Adressen, die der gekoppelte PC über die verschlüsselte Verbindung meldet.
-- **Automatisch wechseln.** Das Tablet bevorzugt das Heimnetz. Wenn der Verbindungsaufbau scheitert, versucht es den anderen verfügbaren Weg. Übertragungen laufen nacheinander. Bricht eine laufende Übertragung ab, wartet die App auf den nächsten Abgleich.
-- **Den Weg erkennen.** Der PC zeigt das Netzwerk über dem QR-Code an. Android nennt es nach dem Scan vor der Bestätigung. Unter **Geräte & Sync** siehst du die verfügbaren bzw. gespeicherten Wege und den letzten Kontakt.
-- **Zurück.** Der Pfeil oben links führt im Einstellungsmenü eine Ebene zurück. Das × schließt das Fenster.
+- **Studio** öffnen, Beat laden und am Mikrofon aufnehmen. Links bleibt der Text sichtbar, rechts liegen Beat und Stimmen auf einer gemeinsamen Zeitleiste. Mit **M** schaltest du eine Spur stumm. Ziehe eine Stimme nach links oder rechts und schalte **Snap** für freie Positionierung aus. Zoome mit zwei Fingern, Strg + Mausrad oder den Tasten + und −.
+- **Geräte und Aufnahme** · Wähle Mikrofon und Ausgabe in der Studioleiste. WAV-Aufnahmen sind in 48 kHz mit 16 oder 24 Bit und in 44,1 kHz mit 16 Bit möglich, sofern der Treiber das Format unterstützt. Die Wiedergabe im Studio nutzt WinMM und die installierten Windows-Decoder.
+- **Medien** über dem Papierkorb sammelt Verweise auf lokale Beats. Du kannst einen Beat für mehrere Songs verwenden. Beim Entfernen aus der Liste bleiben die Datei und bestehende Zuordnungen erhalten.
+- **Abschnitte einfügen** · Schreibe `[Strophe 1]  ·  00:11.60` in eine eigene Zeile. Beim Einfügen erkennt LyricsAssist den Abschnitt und legt die passende Taste an. Mit passendem Beat springst du direkt zur Zeitmarke. Halte die Marke in der Wellenform gedrückt, um rechts oben die Zeit zu entfernen.
+- **Autoscroll** wartet, bis der Schwung deiner manuellen Bewegung abgeklungen ist. Ziehe ausgewählte Songs gemeinsam in den Papierkorb oder nutze den Löschknopf. Das rote Kreuz steht nur noch für „Kein Status“, die Gedankenblase für „Idee“ und ein grüner Haken auch für „Aufgenommen“.
+- **Abgleich** · Android 1.24 und Windows 1.4.0 prüfen nach dem ersten Abgleich regelmäßig den Änderungsstand. Unveränderte Bibliotheken werden dabei übersprungen. Ein regelmäßiger vollständiger Vergleich der Versionsstände bleibt als Rückversicherung. Leere Abgleiche aktualisieren die Statusmeldung nicht fortlaufend.
 
-Für unterwegs brauchen beide Geräte eine Tailscale-Verbindung im selben Tailnet und gegenseitigen Zugriff. Der PC muss wach bleiben. LyricsAssist darf im Infobereich laufen. Halte die Android-App geöffnet und entsperrt und schließe die Menüs für den automatischen Abgleich. Firewall-Regeln und die Tailscale-Konfiguration werden durch das Update nicht geändert. Bereits getrennt angelegte Kopplungen bleiben eigenständig.
-
-Als MSI und portable EXE mit signierten Update-Dateien verfügbar. Funktionstests stehen aus.
+**Hinweise** · Schließe USB-Geräte vor der Auswahl an. Verwende Kopfhörer. Die Stimme bleibt eine eigene Spur. Beats, Aufnahmen und Spurpositionen bleiben lokal und sind von der Textsicherung und dem Geräteabgleich ausgenommen. WAV benötigt mehr Speicher. MSI und portable EXE mit signierten Updateinformationen. Praktische Geräte- und Audiotests stehen aus.
 
 ### English
 
-Update to Android 1.23 and Windows 1.3.5 or later. Sync once over your existing connection with Tailscale and the private home network active on the PC. The PC shares additional addresses over the authenticated connection. Android prefers the local network and can fall back to Tailscale when connecting. Interrupted transfers are retried on a later sync. Existing separate pairings stay separate.
+Open **Studio** to record separate vocal takes over your beat. Choose input and output, mute tracks with **M**, drag takes, switch **Snap** on or off and zoom with pinch, Ctrl + wheel or the zoom buttons. Choose 48 kHz WAV at 16 or 24 bit, or 44.1 kHz at 16 bit, depending on the driver. Studio playback uses WinMM and Windows codecs.
 
-The QR screen and pairing confirmation identify the network. Check **Devices & sync** for routes and the last connection. Use the top left arrow to go back in settings.
+Use **Media** to reuse local beats. Paste headings like `[Verse 1]  ·  00:11.60` on separate lines. Auto-scroll resumes after manual scrolling settles. Drag selected songs to Trash. Status icons and cue removal are clearer. Android 1.24 and Windows 1.4.0 check for changes before exchanging data, with periodic revision checks.
 
-Keep the PC awake, both devices connected to the same tailnet and the Android app unlocked in the foreground with menus closed. The Windows app can run in the tray. The update leaves firewall and Tailscale settings unchanged. Functional testing is pending.
+Connect USB devices first and use headphones. Beats, takes and studio settings stay local, outside text backups and sync. Device and audio testing is pending.
 
 ## Schreiben und üben
 
 LyricsAssist ist ein lokales Songbuch für Windows mit Beatplayer, Textversionen und optionalem Abgleich mit Android.
 
-- **Aufnehmen beim Rappen** – Klicke auf das Mikrofon für Start und Stopp oder halte es für eine kurze Aufnahme. Der Beat läuft weiter. Du findest die eigene WAV-Spur im Songmenü. Die Gerätewahl öffnet die Windows-Soundeinstellungen. Verwende Kopfhörer.
+- **Aufnehmen beim Rappen** – Klicke auf das Mikrofon für Start und Stopp oder halte es für eine kurze Aufnahme. Der Beat läuft weiter. Du findest die eigene WAV-Spur im Songmenü. Im Studio kannst du Ein- und Ausgabe getrennt wählen. Verwende Kopfhörer.
 - **Autoscroll 2.0** – Wähle im Songmenü ein festes Tempo oder folge den Zeitmarken. Beim Einlernen startet der Beat von vorn. Drücke die Leertaste bei jeder Textzeile. Nach der letzten Zeile sind die Einsätze gespeichert. Bei Textänderungen neu einlernen.
 - **Wellenform und Tags** – Klicke auf eine Zeitmarke oder springe mit den Pfeilen durch die Abschnitte. Aktiviere beim Erstellen die Nummerierung, etwa für Speak, Speak 2 und Speak 3. Halte einen Tag gedrückt und klicke den Papierkorb an, um den Knopf zu entfernen. Dein Song bleibt unverändert.
 - **Text und Übersicht** – Markiere ein Wort und wähle per Rechtsklick Notiz +. Klicke auf die Unterstreichung für die Sprechblase. Treffer sind im Text hervorgehoben. Die Fußzeile schätzt die Silbenzahl. Statussymbole zeigen den Fortschritt.
@@ -40,7 +40,7 @@ LyricsAssist ist ein lokales Songbuch für Windows mit Beatplayer, Textversionen
 
 ### English
 
-Write and rehearse lyrics with local version history. Click or hold the mic to record separate WAV takes while the beat plays. Choose devices in Windows sound settings. Auto-scroll follows timed sections or learns line timing from spacebar taps. Jump via waveform markers or the arrows. Add numbered tags, hold to remove toolbar buttons, add notes by right-clicking a word and read them in bubbles. Search highlights matches and the footer estimates syllables.
+Write and rehearse lyrics with local version history. Click or hold the mic to record separate WAV takes while the beat plays. Choose devices inside Studio. Auto-scroll follows timed sections or learns line timing from spacebar taps. Jump via waveform markers or the arrows. Add numbered tags, hold to remove toolbar buttons, add notes by right-clicking a word and read them in bubbles. Search highlights matches and the footer estimates syllables.
 
 Sync song status and custom order with Android 1.17 or newer. With Android 1.18, pair via QR or paste a private single-use invitation. For first-time pairing over Tailscale, select the Tailscale address on Windows. Compare verification codes. Back up before merging. All paired devices share your library. Audio, notes and learned timing stay local. Use the MSI installer or the standalone EXE. The update manifest is signed. Device testing is pending.
 
@@ -77,7 +77,7 @@ Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformati
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.5/LyricsAssist-1.3.5-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.5/LyricsAssist-1.3.5.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.0/LyricsAssist-1.4.0-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.0/LyricsAssist-1.4.0.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
