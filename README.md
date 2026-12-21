@@ -2,25 +2,21 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.3/LyricsAssist-1.4.3-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.3/LyricsAssist-1.4.3.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.4.2
+## Windows 1.4.3
 
-**LyricsAssist Windows 1.4.2 · Spuren im Studio**
+**LyricsAssist Windows 1.4.3 · Studio**
 
-- Tippe mehrere Aufnahmen an, um sie gemeinsam auszuwählen. Erneutes Antippen hebt die Auswahl einer Spur auf.
-- Halte eine markierte Aufnahme und ziehe die Gruppe. Eine halbtransparente Vorschau folgt der Bewegung. Zum endgültigen Löschen ziehst du sie zum Papierkorb und bestätigst die Anzahl direkt in der Zeitleiste.
-- Wische mit Schwung, um durch die Zeitleiste zu gleiten. Mit **0:00** und **±0,1** erreichst du präzise den Anfang. Die gesamte Beatübersicht bleibt unten sichtbar.
-- Der Regler unter **M** ändert die Lautstärke pro Spur. Die Einstellungen bleiben auf dem Gerät.
-- Im Studio ersetzt ein roter Aufnahmeknopf das Mikrofonsymbol. Der separate Abhörknopf bleibt außerhalb des Studios verfügbar. Wenn du die Aufnahme stoppst, pausiert auch der Beat.
+- **Wiedergabe** – Der Audiomix läuft vorwärts, auch wenn Windows kurzzeitig einen älteren Abspielstand meldet. Bewusste Sprünge und Schleifen bleiben möglich. Die gespeicherten Audiodateien bleiben unverändert.
+- **Clip auswählen** – Tippe direkt auf die Wellenform einer Stimme. Ein farbiger Rahmen markiert die Aufnahme. Tippe auf die freie Fläche derselben Zeile für die ganze Spur. Mehrfachauswahl und Ziehen bleiben verfügbar.
+- **Zeitachse** – Dezente Rasterlinien passen sich beim Zoomen an. Die Bedienelemente sind kompakter. Die beiden Tasten für 0,1 Sekunden entfallen. Der Sprung zum Anfang und der Zoom bleiben.
 
-Für die Installation verwende **LyricsAssist-1.4.2-Setup.msi**, für die portable Version **LyricsAssist-1.4.2.exe**. Praktische Gerätetests stehen aus.
+Installiere **LyricsAssist-1.4.3-Setup.msi** oder verwende die portable **LyricsAssist-1.4.3.exe**. Praktische Gerätetests stehen aus.
 
 ### English
 
-Tap vocal takes to select several at once. Hold and drag to move them together. A translucent preview follows your gesture. Drop on the bin and confirm the count to permanently delete the selected takes.
-
-Swipe to glide through the timeline. Jump to the start with **0:00** and fine-tune by **±0.1 seconds**. Set individual track levels below **M**. Studio uses a red record button and hides the separate preview shortcut. Stopping recording pauses the beat too. Device testing is pending.
+The mixer no longer rewinds when Windows reports stale playback positions. Existing audio files are unchanged. Tap a vocal waveform to highlight its clip or the surrounding lane to select the track. Studio has slimmer controls and a zoom-aware time grid. The ±0.1 second buttons have been removed. Device testing is pending.
 
 ## Schreiben und üben
 
@@ -74,7 +70,7 @@ Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformati
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.3/LyricsAssist-1.4.3-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.3/LyricsAssist-1.4.3.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
