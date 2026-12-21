@@ -2,32 +2,31 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.1/LyricsAssist-1.4.1-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.1/LyricsAssist-1.4.1.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.4.1
+## Windows 1.4.2
 
-**LyricsAssist Windows 1.4.1 · Studio**
+**LyricsAssist Windows 1.4.2 · Spuren im Studio**
 
-- Die Spuren liegen in der geteilten Ansicht links, die Lyrics rechts.
-- Wähle deinen Einsatz im Beat und drücke das Mikrofon. Auf dem Knopf läuft ein Countdown von drei Sekunden. Der Beat startet drei Sekunden vor dem Einsatz. Liegt der Einsatz näher am Anfang, bleibt der erste Teil des Countdowns still. Erneut drücken bricht den Vorlauf ab.
-- Die neue Aufnahmespur zeigt beim Einrappen die Wellenform deines Mikrofons. Kopfhörer helfen, den Beat aus der Aufnahme herauszuhalten.
-- Wische oder ziehe zum Navigieren. Halte eine Stimme kurz fest, um sie zu verschieben. Zum Löschen ziehst du sie auf den eingeblendeten Papierkorb und bestätigst direkt in der Zeitleiste.
-- Nach dem Löschen im Aufnahmemenü kehrst du zur Liste zurück.
-- Das Rechtsklickmenü im Text ordnet Notiz und Bearbeitungsbefehle untereinander an. Tastenkürzel haben eine eigene Spalte.
+- Tippe mehrere Aufnahmen an, um sie gemeinsam auszuwählen. Erneutes Antippen hebt die Auswahl einer Spur auf.
+- Halte eine markierte Aufnahme und ziehe die Gruppe. Eine halbtransparente Vorschau folgt der Bewegung. Zum endgültigen Löschen ziehst du sie zum Papierkorb und bestätigst die Anzahl direkt in der Zeitleiste.
+- Wische mit Schwung, um durch die Zeitleiste zu gleiten. Mit **0:00** und **±0,1** erreichst du präzise den Anfang. Die gesamte Beatübersicht bleibt unten sichtbar.
+- Der Regler unter **M** ändert die Lautstärke pro Spur. Die Einstellungen bleiben auf dem Gerät.
+- Im Studio ersetzt ein roter Aufnahmeknopf das Mikrofonsymbol. Der separate Abhörknopf bleibt außerhalb des Studios verfügbar. Wenn du die Aufnahme stoppst, pausiert auch der Beat.
 
-Für die Installation verwende **LyricsAssist-1.4.1-Setup.msi**, für die portable Version **LyricsAssist-1.4.1.exe**. Beats und Aufnahmen bleiben lokal. Praktische Gerätetests stehen aus.
+Für die Installation verwende **LyricsAssist-1.4.2-Setup.msi**, für die portable Version **LyricsAssist-1.4.2.exe**. Praktische Gerätetests stehen aus.
 
 ### English
 
-Studio puts tracks on the left and lyrics on the right. Choose your cue and press the mic for a three-second count-in with beat pre-roll. Any time before the start of the beat is silent. Press again to cancel. A live waveform shows your microphone signal while recording.
+Tap vocal takes to select several at once. Hold and drag to move them together. A translucent preview follows your gesture. Drop on the bin and confirm the count to permanently delete the selected takes.
 
-Drag to pan. Hold a vocal take to move it or drag it to the bin and confirm on the timeline. Deleting a recording in the player returns to the list. The Windows right-click menu now uses a vertical list with separate keyboard shortcuts. Beats and recordings stay local. Device testing is pending.
+Swipe to glide through the timeline. Jump to the start with **0:00** and fine-tune by **±0.1 seconds**. Set individual track levels below **M**. Studio uses a red record button and hides the separate preview shortcut. Stopping recording pauses the beat too. Device testing is pending.
 
 ## Schreiben und üben
 
 LyricsAssist ist ein lokales Songbuch für Windows mit Beatplayer, Textversionen und optionalem Abgleich mit Android.
 
-- **Aufnehmen beim Rappen** – Klicke auf das Mikrofon für Start und Stopp oder halte es für eine kurze Aufnahme. Der Beat läuft weiter. Du findest die eigene WAV-Spur im Songmenü. Im Studio kannst du Ein- und Ausgabe getrennt wählen. Verwende Kopfhörer.
+- **Aufnehmen beim Rappen** – Klicke auf das Mikrofon für Start und Stopp oder halte es für eine kurze Aufnahme. Beim Stoppen pausiert der Beat. Du findest die eigene WAV-Spur im Songmenü. Im Studio kannst du Ein- und Ausgabe getrennt wählen. Verwende Kopfhörer.
 - **Autoscroll 2.0** – Wähle im Songmenü ein festes Tempo oder folge den Zeitmarken. Beim Einlernen startet der Beat von vorn. Drücke die Leertaste bei jeder Textzeile. Nach der letzten Zeile sind die Einsätze gespeichert. Bei Textänderungen neu einlernen.
 - **Wellenform und Tags** – Klicke auf eine Zeitmarke oder springe mit den Pfeilen durch die Abschnitte. Aktiviere beim Erstellen die Nummerierung, etwa für Speak, Speak 2 und Speak 3. Halte einen Tag gedrückt und klicke den Papierkorb an, um den Knopf zu entfernen. Dein Song bleibt unverändert.
 - **Text und Übersicht** – Markiere ein Wort und wähle per Rechtsklick Notiz +. Klicke auf die Unterstreichung für die Sprechblase. Treffer sind im Text hervorgehoben. Die Fußzeile schätzt die Silbenzahl. Statussymbole zeigen den Fortschritt.
@@ -75,7 +74,7 @@ Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformati
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.1/LyricsAssist-1.4.1-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.1/LyricsAssist-1.4.1.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.4.2/LyricsAssist-1.4.2.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
