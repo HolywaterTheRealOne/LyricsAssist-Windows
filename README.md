@@ -2,25 +2,27 @@
 
 Schreibe Songtexte zu deinem Beat. Navigiere mit Zeitmarken durch den Song, übe mit Autoscroll und hole dir frühere Fassungen zurück.
 
-[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.3/LyricsAssist-1.3.3-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.3/LyricsAssist-1.3.3.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
+[**Installationsassistent für Windows**](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.4/LyricsAssist-1.3.4-Setup.msi) · [Einzelne EXE](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.4/LyricsAssist-1.3.4.exe) · [Aktuelles Release](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest) · [Android-App](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest)
 
-## Windows 1.3.3
+## Windows 1.3.4
 
-**LyricsAssist 1.3.3 für Windows** gibt der Wellenform die gesamte Breite des Editors. Die Tasten für Aufnahme und Wiedergabe sitzen darunter.
+**LyricsAssist 1.3.4 für Windows** macht die Leiste unter dem Beat übersichtlicher und vereinfacht das Bearbeiten von Zeitmarken.
 
-- **Direkt zum Einsatz** – Klicke auf den beschrifteten Kopf über einem Tag-Strich. Der Beat startet am Einsatz und der Songtext springt mit. Bei sehr nahen Zeitmarken öffnet sich eine Auswahl mit Namen und Zeiten. Im unteren Teil der Welle kannst du weiterhin frei spulen.
-- **Status auf einen Blick** – Der grüne Haken steht für Fertig und Veröffentlicht, die Sanduhr für In Arbeit und Aufnahmebereit. Das rote Kreuz kennzeichnet Kein Status, Idee und Aufgenommen. Alle sieben Bezeichnungen bleiben erhalten.
-- **Bars beim Rappen** – Im 4/4-Takt zählen vier Schläge als ein Bar. Die App rechnet mit Zeit und Tempo. Die Zahl der geschriebenen Zeilen ändert den Taktzähler nicht. Bei 120 BPM ergeben 32 Sekunden 16 Bars.
-- **Tempo kontrollieren** – Klicke unten auf die Zählleiste oder öffne **… → Bars und Tempo** am Player. Dort findest du die Gesamtzahl inklusive Intro und Outro sowie die einzelnen Abschnitte zwischen den Zeitmarken. Eine A–B-Schleife wird separat angezeigt. Du kannst die BPM eingeben oder den Puls mittippen und die Schläge pro Takt einstellen.
-- **Automatik** – Bei leerem BPM-Feld nutzt die App eine Angabe wie **90 BPM** im Dateinamen oder schätzt das Tempo lokal aus der Audiodatei. Halbes oder doppeltes Tempo ist möglich. Bei Tempowechseln oder Pausen kann die Schätzung abweichen. Die Tempoeinstellung bleibt auf dem Gerät. Ohne Beat kann die App aus zwei Zeitmarken und manuell gesetzten BPM die dazwischenliegenden Bars berechnen. Ohne Zeitbasis lassen sich Bars mit **|** abgrenzen. Ohne verwertbare Angaben erscheint ein Strich.
+- **Alle vier Werte im Blick.** Wörter, Zeilen, Silben und Bars teilen sich bei wenig Platz auf zwei Zeilen auf. Die Wellenform behält die volle Breite.
+- **Zeitmarke entfernen.** Halte die Beschriftung über der Wellenform mit der linken Maustaste gedrückt. Klicke anschließend auf das rote ×. Alternativ zeigt ein Rechtsklick das ×. Bei gruppierten Marken wählst du den gewünschten Einsatz aus. Überschrift und Songtext bleiben erhalten. Ein kurzer Klick springt weiterhin zum Einsatz.
+- **Kürzeres Songmenü.** Im geöffneten Song findest du Notizen, Aufnahmen und Autoscroll unter **Song-Werkzeuge**. Den Status änderst du direkt am Symbol. Einzelne Songs verschiebst du per Drag & Drop.
+- **Aufgeräumte Einstellungen.** Allgemein, Bibliothek und Über LyricsAssist bündeln die Optionen. Unter **Audioeinstellungen** findest du die Ein- und Ausgabe.
 
-Die automatische Aktualisierung von 1.3.2 nutzt je nach Installation die MSI oder die einzelne EXE. Beende LyricsAssist vor einer manuellen Installation über das Symbol im Infobereich. MSI und EXE tragen kein Windows-Herausgeberzertifikat. Die Funktionstests stehen noch aus.
+Nutze den Installationsassistenten (MSI) oder die portable EXE. Beide Varianten erhalten ihre Updates über GitHub. Funktionstests stehen noch aus.
 
 ### English
 
-The waveform spans the editor. Playback and recording controls sit below it. Select a marker head to jump in the lyrics and play from that point. Overlapping markers open a list. All seven statuses use a consistent green check, hourglass or red cross.
+- Word, line, syllable and bar counts switch to two rows when space is tight.
+- Hold the left mouse button on a label above the waveform, then select the red × to remove just its timestamp. For grouped cues, choose which one to remove. A short click still jumps to the cue.
+- Find notes, recordings and autoscroll under **Song tools** in the open song. Drag individual songs to move them.
+- Settings now groups options under General, Library and About LyricsAssist.
 
-Open the counter or **… → Bars and tempo** to check totals for the beat, timed sections and A–B loop. A bar in 4/4 lasts four beats. The estimate uses duration and tempo. Type or tap BPM to override a filename hint or local audio estimate. Check for half or double tempo. A single tempo may be inaccurate for songs with tempo changes. Without a beat, supply timed markers and BPM or separate bars with **|**. Functional testing is pending.
+Choose the setup wizard (MSI) or the standalone EXE. Functional testing is pending.
 
 ## Schreiben und üben
 
@@ -55,26 +57,26 @@ Sync song status and custom order with Android 1.17 or newer. With Android 1.18,
 
 Für Windows 11 mit .NET Framework 4.8. Schließe eine laufende Testversion. Öffne die MSI-Datei, folge dem Assistenten und starte LyricsAssist aus dem Startmenü. Die optionale Desktop-Verknüpfung ersetzt eine gleichnamige Verknüpfung. Die einzelne EXE kannst du direkt aus einem festen Ordner starten. Beide Varianten verwenden dieselben lokalen Daten. Für einen Wechsel zur MSI-Version brauchst du keinen Import.
 
-Die App startet auf Englisch. Wähle **… → Deutsch**. **Mit Windows starten** ist optional und standardmäßig aus. Bei aktivierter Option öffnet sich die App bei der Anmeldung minimiert. Nach einem Wechsel von der Einzeldatei zur installierten App die Option ggf. einmal aus- und wieder einschalten.
+Die App startet auf Englisch. Wähle **… → Language → Deutsch**. **Mit Windows starten** ist optional und standardmäßig aus. Bei aktivierter Option öffnet sich die App bei der Anmeldung minimiert. Nach einem Wechsel von der Einzeldatei zur installierten App die Option ggf. einmal aus- und wieder einschalten.
 
 Die automatische Suche prüft beim Start und alle vier Stunden die Versionsdatei auf GitHub. Du kannst sie unter **… → Updates** deaktivieren und jederzeit manuell prüfen. GitHub erhält dabei deine IP-Adresse. Songdaten werden nicht hochgeladen. Die App prüft die Signatur der Versionsdatei und die SHA-256-Prüfsumme der MSI. Die Einzeldatei erhält ihre eigene signierte Versionsdatei und wird direkt aktualisiert. EXE und MSI tragen kein Windows-Herausgeberzertifikat. Windows kann beim Download oder Start eine Warnung anzeigen.
 
 ## Geräte verbinden
 
-1. Sichere die vorhandenen Bibliotheken. Öffne am PC **… → WLAN-Abgleich**. Wähle die Heimnetzadresse, falls mehrere angezeigt werden. Falls Windows nachfragt, erlaube den Netzwerkzugriff nur in privaten Netzwerken.
-2. Öffne auf Android **… → WLAN-Abgleich mit Windows → QR-Code scannen**. Vergleiche die sechs Zeichen und bestätige auf beiden Geräten. Verwende nur Geräte, denen du vertraust.
-3. Am PC kannst du unter **… → WLAN-Abgleich → Android-Gerät verbinden** weitere Geräte hinzufügen. Nutze für jedes Gerät einen neuen Code. Bei einer neuen Kopplung wählst du die Startbibliothek auf Android. Gleiche Titel aus unabhängigen Bibliotheken können mehrfach vorkommen.
+1. Sichere die vorhandenen Bibliotheken. Öffne am PC **… → Geräte & Sync**. Wähle die Heimnetzadresse, falls mehrere angezeigt werden. Falls Windows nachfragt, erlaube den Netzwerkzugriff nur in privaten Netzwerken.
+2. Öffne auf Android **… → Einstellungen → Geräte & Sync → QR-Code scannen**. Vergleiche die sechs Zeichen und bestätige auf beiden Geräten. Verwende nur Geräte, denen du vertraust.
+3. Am PC kannst du unter **… → Geräte & Sync → Android-Gerät verbinden** weitere Geräte hinzufügen. Nutze für jedes Gerät einen neuen Code. Bei einer neuen Kopplung wählst du die Startbibliothek auf Android. Gleiche Titel aus unabhängigen Bibliotheken können mehrfach vorkommen.
 4. Lass die Windows-App im selben privaten IPv4-Netz oder gemeinsamen Tailnet geöffnet. Sie darf im Infobereich weiterlaufen. Öffne und entsperre LyricsAssist auf Android. Geräte tauschen Änderungen über den PC aus. Ein direkter Abgleich zweier Android-Geräte ohne PC ist nicht vorgesehen.
 5. Die Schutzpause beträgt acht Sekunden nach der letzten gespeicherten Texteingabe und 30 Sekunden bei größeren Löschungen. Aktiver Autoscroll oder offene Menüs können den Abgleich verzögern. Bei konkurrierenden Textänderungen prüfe die zusätzliche Fassung mit **(Android)**. Beats bleiben lokal.
 6. Trenne ein Gerät vor einem Wechsel und warte, bis die Gegenseite die Nachricht erhalten hat. Bereits übertragene Daten bleiben erhalten. Bei einer geänderten PC-Adresse neu koppeln.
 
 ## Daten und Sicherungen
 
-Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformationen sind über das Windows-Benutzerkonto geschützt. Texte, Bilder und JSON-Sicherungen sind unverschlüsselt. Unter **Automatische Textsicherungen** kannst du lokale Kopien als neuen Song retten. Sie bleiben nach dem Löschen eines Songs erhalten, bis sie einzeln entfernt oder ersetzt werden. Die Deinstallation lässt deine Bibliothek bestehen. Erstelle zusätzlich regelmäßige Sicherungen auf einem getrennten Laufwerk.
+Die Bibliothek liegt unter `%LOCALAPPDATA%\LyricsAssist`. Die Kopplungsinformationen sind über das Windows-Benutzerkonto geschützt. Texte, Bilder und JSON-Sicherungen sind unverschlüsselt. Unter **Sicherungen → Automatische Textsicherungen** kannst du lokale Kopien als neuen Song retten. Sie bleiben nach dem Löschen eines Songs erhalten, bis sie einzeln entfernt oder ersetzt werden. Die Deinstallation lässt deine Bibliothek bestehen. Erstelle zusätzlich regelmäßige Sicherungen auf einem getrennten Laufwerk.
 
 ## English
 
-[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.3/LyricsAssist-1.3.3-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.3/LyricsAssist-1.3.3.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
+[Install LyricsAssist for Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.4/LyricsAssist-1.3.4-Setup.msi) or [run the standalone executable](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/download/v1.3.4/LyricsAssist-1.3.4.exe). Close any running copy before installing. The setup wizard is in German. Select **Installieren** to install and **Fertig** to finish. The editor supports English and German.
 
 Drag songs into albums or drop them at the line to reorder them. Ctrl + click selects multiple songs. Pairing skips internal virtual adapters and opens the QR code directly when there is one suitable network.
 
